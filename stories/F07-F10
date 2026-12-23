@@ -1,0 +1,35 @@
+# User Stories: F07 to F10
+
+<div align="center">
+
+## F07: Registration
+
+| Story | User story | Acceptance criteria | Status |
+|:---:|:---|:---|:---:|
+| US15 | As a visitor, I want to register so that I can have my own account. | Valid details create an account. I can sign in with it. | Draft |
+| US16 | As a visitor, I want clear validation messages so that I can correct my details. | Missing or invalid fields show errors. A duplicate email is rejected. | Draft |
+
+## F08: Login and logout
+
+| Story | User story | Acceptance criteria | Status |
+|:---:|:---|:---|:---:|
+| US17 | As a visitor, I want to sign in so that I can access my account. | Valid details open the account page. Invalid details show an error. | Draft |
+| US18 | As a visitor, I want to reset a forgotten password so that I can regain access. | A registered email gets a confirmation. An invalid email format shows an error. | Draft |
+| US19 | As a customer, I want to sign out so that others cannot use my account. | The session ends. Account pages require sign-in again. | Draft |
+
+## F09: Shopping cart
+
+| Story | User story | Acceptance criteria | Status |
+|:---:|:---|:---|:---:|
+| US20 | As a visitor, I want to change quantities so that I can order what I need. | Line totals and cart total update correctly. | Draft |
+| US21 | As a visitor, I want to remove items so that I can drop unwanted products. | The item is removed and the total updates. | Draft |
+
+## F10: Checkout and payment
+
+| Story | User story | Acceptance criteria | Status |
+|:---:|:---|:---|:---:|
+| US22 | As a customer, I want to enter a billing address so that my order is recorded correctly. | Required fields are validated. A valid address allows me to continue. | Draft |
+| US23 | As a customer, I want to choose a payment method so that I can pay my way. | Each method shows its required fields. Invalid details are rejected. | Draft |
+| US24 | As a customer, I want an order confirmation so that I know it succeeded. | An invoice number is shown. The order appears under Invoices. | Draft |
+
+</div>
